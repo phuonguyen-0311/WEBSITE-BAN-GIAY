@@ -1,0 +1,181 @@
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 120px;
+    height: 80px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 20px;
+}
+
+.icons span {
+    margin-left: 20px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+/* Hero Banner */
+.hero {
+    height: 500px;
+    background-image: url('images/banner.png'); 
+    background-size: cover; 
+    background-position: center; 
+    display: flex;
+    align-items: center;
+    padding: 0 120px;
+}
+
+.hero-content {
+    background-color: rgba(255, 255, 255, 0.85); 
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 24px;
+}
+
+.btn-buy {
+    padding: 15px 30px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Danh sách sản phẩm (Chia đúng 3 cột) */
+.products-section {
+    padding: 60px 120px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 cột bằng nhau */
+    gap: 40px; 
+}
+
+.product-card {
+    border: 1px solid #eee;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s;
+    background-color: #fff;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.product-image {
+    height: 320px; 
+    width: 100%;
+    overflow: hidden;
+    background-color: #f9f9f9;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-name {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.product-price {
+    font-weight: bold;
+    color: #d9534f;
+    font-size: 18px;
+}
+
+/* Footer */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 120px;
+    background-color: #1a1a1a;
+    color: #fff;
+}
+
+.footer-col h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.footer-col h3 {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #888;
+}
+
+.footer-col p {
+    margin-bottom: 12px;
+    color: #ccc;
+    font-size: 14px;
+}
+
+.footer-col input {
+    padding: 12px;
+    margin-bottom: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 4px;
+}
+
+.footer-col button {
+    padding: 12px 20px;
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+}
